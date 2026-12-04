@@ -843,7 +843,7 @@ function describe(ev) {
     case 'CreateEvent': return `created ${esc(p.ref_type)} <strong>${esc(p.ref || repo)}</strong>${p.ref ? ` <span class="r">in ${repo}</span>` : ''}`;
     case 'WatchEvent': return `starred <strong>${repo}</strong>`;
     case 'ForkEvent': return `forked <strong>${repo}</strong>`;
-    case 'PullRequestEvent': return `${esc(p.action)} PR <strong>${esc((p.pull_request || {}).title || '')}</strong>`;
+    case 'PullRequestEvent': return `${esc(p.action)} PR <strong>${esc((p.pull_request || {}).title || ('#' + (p.number || '') + ' in ' + ev.repo.name.replace(GH_USER + '/', '')))}</strong>`;
     case 'IssuesEvent': return `${esc(p.action)} issue <strong>${esc((p.issue || {}).title || '')}</strong>`;
     case 'PublicEvent': return `made <strong>${repo}</strong> public`;
     case 'DeleteEvent': return `deleted ${esc(p.ref_type)} <strong>${esc(p.ref)}</strong>`;
