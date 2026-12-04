@@ -1,25 +1,55 @@
-# Niranjan-Shinde-Portfolio
+# Niranjan Shinde — Portfolio
+
+Personal portfolio of **Niranjan Shinde**, Data Analyst, Data Scientist and ML Engineer based in Pune, India.
+
+🔗 **Live site:** [niranjan-shinde-portfolio.vercel.app](https://niranjan-shinde-portfolio.vercel.app)
+
+Built with HTML, CSS and JavaScript · Deployed on Vercel · Light and dark mode
+
+---
 
 ## Screenshots
 
-### Home Page
-<img src="Screenshots/Home.png" width="600"/>
+### Home
+<img src="Screenshots/home.png" width="700"/>
 
-### About Page
-<img src="Screenshots/About.png" width="600"/>
+### Dark mode
+<img src="Screenshots/home-dark.png" width="700"/>
 
-### Skills Page
-<img src="Screenshots/Skills.png" width="600"/>
+### About
+<img src="Screenshots/about.png" width="700"/>
 
-### Projects Page
-<img src="Screenshots/Projects.png" width="600"/>
+### Skills
+<img src="Screenshots/skills.png" width="700"/>
 
-### Live Activity
-<img src="Screenshots/Live Activity.png" width="600"/>
+### Projects
+<img src="Screenshots/projects.png" width="700"/>
 
-### Journey Page
-<img src="Screenshots/Journey.png" width="600"/>
+### Certifications
+<img src="Screenshots/credentials.png" width="700"/>
 
-### Contact Page
-<img src="Screenshots/Contact.png" width="600"/>
+### Live GitHub activity
+<img src="Screenshots/activity.png" width="700"/>
 
+### Journey
+<img src="Screenshots/journey.png" width="700"/>
+
+### Contact
+<img src="Screenshots/contact.png" width="700"/>
+
+### Mobile
+<img src="Screenshots/mobile.png" width="300"/>
+
+---
+
+## Run locally
+
+Clone the repo and open `index.html` in your browser.
+
+```bash
+git clone https://github.com/iamniranjan7/Niranjan-Shinde-Portfolio.git
+```
+
+## Contact
+
+📧 [niranjanshinde0599@gmail.com](mailto:niranjanshinde0599@gmail.com) · 💼 [LinkedIn](https://linkedin.com/in/niranjan-shinde7) · 🏆 [Kaggle](https://www.kaggle.com/niranjan0705)
